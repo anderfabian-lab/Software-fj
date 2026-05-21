@@ -1,0 +1,2 @@
+2026-05-21 16:40:45,200 - ERROR - Error registrando cliente: Can't instantiate abstract class Cliente without an implementation for abstract method 'mostrar_info'
+2026-05-21 16:47:53,299 - ERROR - Error registrando cliente: Can't instantiate abstract class Cliente without an implementation for abstract method 'mostrar_info'
